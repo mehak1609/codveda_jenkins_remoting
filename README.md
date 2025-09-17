@@ -1,4 +1,5 @@
 Jenkins Remoting Project
+
 1️⃣ Project Overview
 
 This project demonstrates a Jenkins Remoting setup with one master node and three remote agents.
@@ -13,6 +14,7 @@ agent2 → linux-node (Linux)
 agent3 → remote-node2 (Windows)
 
 2️⃣ Folder Structure
+
 jenkins-remoting-project/
 │
 ├── agent/                 → remote-node Windows agent folder
@@ -34,7 +36,7 @@ jenkins-remoting-project/
 ## 3️⃣ Setup Instructions
 
 1. **Clone the repository**
-```bash
+
 git clone https://github.com/mehak1609/codveda_jenkins_remoting.git
 cd codveda_jenkins_remoting
 
