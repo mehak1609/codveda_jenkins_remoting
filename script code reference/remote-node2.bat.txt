@@ -1,9 +1,9 @@
 @echo off
-REM Jenkins Remote Node Auto-Connect Script for linux-node
-set JENKINS_URL=http://10.81.210.76:8080/
-set NODE_NAME=linux-node
-set WORK_DIR=C:\jenkins-agent2
-set SECRET=771bcec015b15f2a5432c847bc81977aeb23f74539141af193791203e98e1f54
+REM Jenkins Remote Node Auto-Connect Script for remote-node2
+set JENKINS_URL=http://HP:8080/
+set NODE_NAME=remote-node2
+set WORK_DIR=C:\jenkins-agent3
+set SECRET=d9c25e9c67416871d894bca33cff22dd77065ef9691322e0938929366305990f
 
 if not exist "%WORK_DIR%" mkdir "%WORK_DIR%"
 if not exist "%WORK_DIR%\agent.jar" (

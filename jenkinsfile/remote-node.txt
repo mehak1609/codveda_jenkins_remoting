@@ -1,0 +1,11 @@
+pipeline {
+    agent { label 'remote-node' }
+    stages {
+        stage('Build-Test') {
+            steps {
+                bat 'echo Hello from Jenkins Remote Node > build.txt'
+                bat 'dir'
+            }
+        }
+    }
+}

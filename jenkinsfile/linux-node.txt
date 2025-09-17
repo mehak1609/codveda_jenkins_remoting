@@ -1,0 +1,20 @@
+pipeline {
+    agent { label 'linux-node' }  
+    stages {
+        stage('Build') {
+            steps {
+                bat 'echo Building on windows-node... > build.txt'
+            }
+        }
+        stage('Test') {
+            steps {
+                bat 'echo Running tests on windows-node... >> build.txt'
+            }
+        }
+        stage('Deploy') {
+            steps {
+                bat 'echo Deploying from windows-node... >> build.txt'
+            }
+        }
+    }
+}

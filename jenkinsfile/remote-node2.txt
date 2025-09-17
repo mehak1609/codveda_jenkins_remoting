@@ -1,0 +1,12 @@
+pipeline {
+    agent { label 'remote-node2' }
+
+    stages {
+        stage('Build') {
+            steps {
+                echo "Running build on remote-node2"
+                bat 'echo Build successful on remote-node2 > build.txt'
+            }
+        }
+    }
+}
