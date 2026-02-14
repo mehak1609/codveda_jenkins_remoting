@@ -68,8 +68,7 @@ cd codveda_jenkins_remoting
 
 ---
 
-## 6️⃣ GitHub Info
-- Repository: [codveda_jenkins_remoting](https://github.com/mehak1609/codveda_jenkins_remoting.git)  
+## 6️⃣ GitHub Info 
 - GitHub Username: [mehak1609](https://github.com/mehak1609)
 
 
